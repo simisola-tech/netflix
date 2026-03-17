@@ -1,0 +1,16 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  --background-color: #000000;
+  --primary-color:black;
+  --secondary-color:red;
+  --text-color:white;
+  --button-color: #e50814;
+  --card-color: #1E172C;
+  --faq-color: #2D2D2D;
+  
+}

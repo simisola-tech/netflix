@@ -1,0 +1,96 @@
+section {
+  width: 100%;
+  height: 100vh;
+  background-image: url("https://i.postimg.cc/1XGfLc4C/NG-en-20260309-TRIFECTA-perspective-7d3eb0f8-8201-4772-8dbf-d528e2abbe76-small.jpg");
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  filter: brightness(40%);
+
+}
+.headerContainer {
+  width: 85%;
+  height: 70px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  img {
+    width: 170px;
+    height: 80px;
+    margin-left: -18px;
+  }
+
+  .btn {
+    width: 80px;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+    background-color: var(--button-color);
+    color: var(--text-color);
+  }
+}
+.heroContainer {
+  width: 85%;
+  height: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+
+  h1 {
+    font-size: 60px;
+    width: 50%;
+    text-align: center;
+    color: var(--text-color);
+  }
+  h3 {
+    color: var(--text-color);
+  }
+  p {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-color);
+  }
+}
+.textHolder {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  input {
+    width: 25%;
+    height: 50px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    border: 1px solid #5e5e5e;
+    background-color: transparent;
+    color: var(--text-color);
+
+
+
+    
+  }
+  .btn1 {
+    width: 180px;
+    height: 50px;
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    border-radius: 5px;
+    border: none;
+    color: var(--text-color);
+    background-color: var(--button-color);
+
+  }
+}

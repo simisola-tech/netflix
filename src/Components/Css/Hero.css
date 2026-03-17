@@ -1,0 +1,79 @@
+.HeroContainer {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  background-color: var(--background-color);
+}
+article {
+  width: 85%;
+  height: 100%;
+}
+.text1 {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  align-items: center;
+}
+.CardsHolder1 {
+  width: 100%;
+  height: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-around;
+
+  .Cards {
+    width: 16%;
+    height: 95%;
+    border-radius: 8px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      background-size: cover;
+      border-radius: 8px;
+    }
+  }
+}
+
+.text2 {
+  width: 100%;
+  height: 10%;
+  display: flex;
+  align-items: center;
+}
+.CardsHolder2 {
+  width: 100%;
+  height: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+
+  .Cards {
+    width: 24%;
+    height: 100%;
+    background-color: var(--card-color);
+    border-radius: 8px;
+    padding: 20px;
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    h2 {
+      color: var(--text-color);
+    }
+    p {
+      font-weight: 600;
+      color: var(--text-color);
+    }
+    img {
+      width: 100px;
+      height: 70px;
+      margin-top: 50px;
+      margin-left: 190px;
+    }
+  }
+}
